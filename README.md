@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # VoyageFlow - Travel Planning Web Application
 
 ## 🌍 Project Overview
@@ -143,3 +144,7 @@ For any queries or suggestions, please reach out through the social media links 
 ---
 
 **Happy Traveling with VoyageFlow! ✈️🌴**
+=======
+# Voyageflow
+Hackathon Project 
+>>>>>>> 403e5f848571581ae24f70ea4e37baeff115e0e9
