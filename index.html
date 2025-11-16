@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoyageFlow - Hackathon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+        <section id="page-registration" class="page-container">
+            <div class="form-container">
+                <h1 class="brand-logo">VoyageFlow.</h1>
+                <h2>Create Your Account</h2>
+                <p>Enter your details to join VoyageFlow.</p>
+
+                <form id="registration-form" novalidate>
+                    <div class="form-group floating">
+                        <input type="text" id="name" placeholder=" " required>
+                        <label for="name">Full Name</label>
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+
+                    <div class="form-group floating">
+                        <input type="email" id="email" placeholder=" " required>
+                        <label for="email">Email Address</label>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+
+                    <div class="form-group floating">
+                        <input type="tel" id="phone" placeholder=" " required>
+                        <label for="phone">Phone Number</label>
+                        <span class="error-message" id="phone-error"></span>
+                    </div>
+
+                    <div class="form-group floating">
+                        <input type="text" id="address" placeholder=" ">
+                        <label for="address">Address <span class="optional-text">(Optional)</span></label>
+                        <span class="error-message" id="address-error"></span>
+                    </div>
+
+                    <div class="form-group floating">
+                        <input type="text" id="pin" placeholder=" " required>
+                        <label for="pin">PIN Code</label>
+                        <span class="error-message" id="pin-error"></span>
+                    </div>
+
+                    <button type="submit" class="btn">Submit & Start</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="page-blog" class="page-container">
+            <h2>Travel Blog & Destinations</h2>
+            <p>Check out our top destinations!</p>
+
+            <nav class="sticky-nav">
+                <a href="#paris">Paris</a>
+                <a href="#tokyo">Tokyo</a>
+                <a href="#rome">Rome</a>
+                <a href="#goa">Goa</a>
+                <a href="#kyoto">Kyoto</a>
+            </nav>
+
+            <div class="blog-content">
+                <div id="paris" class="blog-section">
+                    <h3>Bonjour Paris!</h3>
+                    <img src="images/paris.png" alt="Paris">
+                    <p>Our classic Paris trip includes economy flights, 3 nights in a central 3-star hotel, and entry passes to the Eiffel Tower and the Louvre Museum. A guided city tour is also included.</p>
+                    <button class="btn btn-select-trip" data-price="20000">Select Paris Trip (Base: ₹20,000)</button>
+                </div>
+
+                <div id="tokyo" class="blog-section">
+                    <h3>Konnichiwa Tokyo!</h3>
+                    <img src="images/tokyo.png" alt="Tokyo">
+                    <p>This premium Tokyo package features business class flights, 5 nights in a 5-star Shinjuku hotel, passes to the incredible teamLab Planets digital art museum, and a day trip to Mt. Fuji.</p>
+                    <button class="btn btn-select-trip premium-offer" data-price="65000">Premium: Tokyo (Base: ₹65,000)</button>
+                </div>
+
+                <div id="rome" class="blog-section">
+                    <h3>Ciao Rome!</h3>
+                    <img src="images/rome.png" alt="Rome">
+                    <p>This budget-friendly Rome tour includes your AC bus transport from major hubs, 3 nights in a shared hostel, and a guided walking tour of the Colosseum and Roman Forum. (Excludes flights)</p>
+                    <button class="btn btn-select-trip special-offer" data-price="5000">Special Offer: Rome (Base: ₹5,000)</button>
+                </div>
+
+                <div id="goa" class="blog-section">
+                    <h3>Susegad Goa!</h3>
+                    <img src="images/goa.png" alt="Goa">
+                    <p>This special offer is a 3-day guided culinary journey, covering the best of Goan seafood and street food. Includes visits to local eateries and a spice farm tour. (Note: Flights & stay not included)</p>
+                    <button class="btn btn-select-trip special-offer" data-price="2500">Special Offer: Goa (Base: ₹2,500)</button>
+                </div>
+
+                <div id="kyoto" class="blog-section">
+                    <h3>Welcome to Kyoto!</h3>
+                    <img src="images/kyoto.png" alt="Kyoto">
+                    <p>Experience traditional Japan. This package includes a guided tour of the Fushimi Inari shrine, entry to the Kinkaku-ji (Golden Pavilion), and an authentic tea ceremony. (Excludes flights & stay)</p>
+                    <button class="btn btn-select-trip" data-price="6000">Select Kyoto Sightseeing (Base: ₹6,000)</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="page-calculator" class="page-container">
+            <h2>Plan Your Trip</h2>
+            <p>Select your preferred options and see the total price.</p>
+
+            <div class="calculator-body">
+                <div class="calc-section">
+                    <h3>Travel Options (Select any one)</h3>
+                    <div class="option-item">
+                        <label>
+                            <input type="radio" class="calc-option" data-price="20000" name="travel-option">
+                            Economy Flight (₹20,000)
+                        </label>
+                    </div>
+                    <div class="option-item">
+                        <label>
+                            <input type="radio" class="calc-option" data-price="65000" name="travel-option">
+                            Business Class Flight (Premium: ₹65,000)
+                        </label>
+                    </div>
+                    <div class="option-item">
+                        <label>
+                            <input type="radio" class="calc-option" data-price="5000" name="travel-option">
+                            AC Sleeper Bus (Special: ₹5,000)
+                        </label>
+                    </div>
+                </div>
+
+                <div class="calc-section">
+                    <h3>Food Packages (Select multiple)</h3>
+                    <div class="option-item">
+                        <label>
+                            <input type="checkbox" class="calc-option" data-price="3000">
+                            Breakfast Only (₹3,000)
+                        </label>
+                    </div>
+                    <div class="option-item">
+                        <label>
+                            <input type="checkbox" class="calc-option" data-price="8000">
+                            All Meals Included (₹8,000)
+                        </label>
+                    </div>
+                </div>
+
+                <div class="calc-section">
+                    <h3>Activities (Select multiple)</h3>
+                    <div class="option-item">
+                        <label>
+                            <input type="checkbox" class="calc-option" data-price="2500">
+                            Local Food Tour (Special: ₹2,500)
+                        </label>
+                    </div>
+                    <div class="option-item">
+                        <label>
+                            <input type="checkbox" class="calc-option" data-price="6000">
+                            City Sightseeing Bus (₹6,000)
+                        </label>
+                    </div>
+                    <div class="option-item">
+                        <label>
+                            <input type="checkbox" class="calc-option" data-price="7500">
+                            Museum & Art Gallery Pass (₹7,500)
+                        </label>
+                    </div>
+                </div>
+
+                <div class="total-price-container">
+                    <h3>TOTAL PRICE:</h3>
+                    <h2>₹<span id="total-price">0</span></h2>
+                </div>
+
+                <button class="btn" id="confirm-booking-btn">Confirm & Book Now</button>
+            </div>
+        </section>
+
+        <section id="page-confirmation" class="page-container">
+            <div class="confirmation-container">
+                <div class="checkmark-icon">
+                    <span>&#10003;</span>
+                </div>
+                <h2>Booking Simulated!</h2>
+                <p>Thank you for using VoyageFlow. Your trip has been planned.</p>
+                <p>This is a demo project. No real booking has been made.</p>
+
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+
+                <button class="btn" onclick="resetAndStartOver()">Start Over</button>
+            </div>
+        </section>
+    </main>
+
+    <div id="success-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-success-modal">&times;</span>
+            <h2>Success!</h2>
+            <p>Registration successful. Redirecting you to the blog page...</p>
+        </div>
+    </div>
+    
+    <div id="confirm-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-confirm-modal">&times;</span>
+            <h2>Booking Simulated!</h2>
+            <p>Your itinerary is finalized. Redirecting to the confirmation page...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
